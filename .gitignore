@@ -1,0 +1,8 @@
+node_modules/
+.env
+logs/
+tls/*.pem
+tls/*.key
+tls/*.crt
+.DS_Store
+Thumbs.db
